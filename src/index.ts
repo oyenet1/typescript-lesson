@@ -8,9 +8,14 @@ let firstName: string = "Bowofade Oyerinde"
 // boolean type
 let isTall: boolean
 
+// null
+let nothing = null;
 age = 90
 firstName = "Akindele Oyerinde"
 isTall = true
 
+nothing = null
 
-console.log(age, firstName, isTall)
+
+
+console.log(age, firstName, isTall, nothing)

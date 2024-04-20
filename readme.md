@@ -24,3 +24,13 @@ to install the runner
 ```sh
 npm install -g ts-node
 ```
+
+
+Initialize a project with config file
+```sh
+tsc --init
+```
+uncomment and configure the rootDir and outDir
+
+to run the project run `tsc`
+
