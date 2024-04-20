@@ -32,5 +32,7 @@ tsc --init
 ```
 uncomment and configure the rootDir and outDir
 
-to run the project run `tsc`
+to run the project run `tsc` or `tsc --watch` to watch for changes. 
+
+- To create a node watch for the programing type ` node --watch dist/filename`
 

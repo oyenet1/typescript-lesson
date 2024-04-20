@@ -14,7 +14,7 @@ age = 90
 firstName = "Akindele Oyerinde"
 isTall = true
 
-nothing = null
+nothing = 'I changed this into string!!!'
 
 
 
