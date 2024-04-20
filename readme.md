@@ -13,8 +13,14 @@ npm install -g typescript
 
 to run the program make sure you are in the directory and run
 
-```ts
+```sh
 tsc filename.ts
 ```
+to compile the code
 
-or ypu can use visual studio code runner.
+or you can use visual studio code runner.
+
+to install the runner
+```sh
+npm install -g ts-node
+```
